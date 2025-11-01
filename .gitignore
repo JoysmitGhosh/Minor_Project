@@ -1,0 +1,22 @@
+# Ignore everything by default
+*
+
+# Keep only these folders
+!resume_api/
+!resume-interview-bot/
+
+# Keep these files
+!.gitignore
+!README.md
+
+# Inside backend - ignore venv, cache, db, etc.
+resume_api/venv/
+resume_api/__pycache__/
+resume_api/*.pyc
+resume_api/*.sqlite3
+
+# Inside frontend - ignore node_modules and build
+resume-interview-bot/node_modules/
+resume-interview-bot/build/
+resume-interview-bot/.env
+
